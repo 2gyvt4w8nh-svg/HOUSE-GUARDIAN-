@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="HOUSE GUARDIAN provides fast HVAC & appliance repair across Chicagoland. Call (708) 289-2413 for same-day service.">
+  <title>HOUSE GUARDIAN | HVAC & Appliance Repair</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>HOUSE GUARDIAN</h1>
+        <p>HVAC and appliance repair you can depend on.</p>
+      </div>
+      <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Quote</a>
+      </nav>
+        <div class="header-cta">
+          <a class="phone-link" href="tel:+17082892413">(708) 289-2413</a>
+          <a class="button small" href="#contact">Request Quote</a>
+        </div>
+      <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Open menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+          <h2>Fast HVAC and appliance repair across Chicagoland.</h2>
+          <p>HOUSE GUARDIAN provides trusted repairs, honest estimates, and quick service throughout the North Side and the greater Chicagoland area.</p>
+        <a class="button" href="#contact">Request a Quote</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>About HOUSE GUARDIAN</h2>
+        <p>HOUSE GUARDIAN is a family-owned HVAC and appliance repair company. We serve homeowners with fast, friendly service and repairs that last.</p>
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>Certified Technicians</h3>
+            <p>Our team repairs HVAC systems, refrigerators, dryers, ovens, and more with professional care.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Transparent Quotes</h3>
+            <p>We give clear pricing and honest recommendations before starting any repair.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Quick Scheduling</h3>
+            <p>Same-day or next-day service is available so your home stays comfortable and safe.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p>HOUSE GUARDIAN handles HVAC and appliance repairs for homes and small businesses. Choose the service that fits your needs.</p>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>HVAC Repair</h3>
+            <p>Heater, furnace, air conditioner, and thermostat repair to keep your home comfortable year-round.</p>
+          </article>
+          <article class="service-card">
+            <h3>Appliance Repair</h3>
+            <p>Refrigerator, washer, dryer, oven, and dishwasher repairs with fast diagnosis and reliable fixes.</p>
+          </article>
+          <article class="service-card">
+            <h3>Maintenance & Tune-Ups</h3>
+            <p>Preventive maintenance to extend equipment life, improve efficiency, and reduce emergency repairs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-section">
+        <h2>Get a Quote</h2>
+        <p>Tell us what needs repair and we’ll send you a fast quote plus available appointment times.</p>
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required />
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your phone number" required />
+
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option value="hvac-repair">HVAC Repair</option>
+              <option value="appliance-repair">Appliance Repair</option>
+              <option value="maintenance">Maintenance / Tune-up</option>
+              <option value="other">Other</option>
+            </select>
+
+            <label for="message">Details</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us what needs repair" required></textarea>
+
+            <button type="submit" class="button">Request Quote</button>
+            <p id="formStatus" class="form-status"></p>
+          </form>
+
+          <div class="contact-info">
+            <h3>Contact Details</h3>
+              <p><strong>Phone:</strong> (708) 289-2413</p>
+            <p><strong>Email:</strong> contact@houseguardian.com</p>
+              <p><strong>Service Area:</strong> Chicagoland — North Side, West, South, East, and surrounding suburbs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 HOUSE GUARDIAN. HVAC and appliance repair for every home.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
